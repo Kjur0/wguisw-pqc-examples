@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-TARGET_DIR="${1:-.}"
+TARGET_DIR="${1:-.}" # Domyślnie bieżący katalog, można podać inny katalog jako argument
 
 printf "%-30s | %-20s | %-22s | %s\n" "PLIK" "KLUCZ" "PODPIS" "STATUS"
 printf -- "-------------------------------+----------------------+------------------------+---------\n"

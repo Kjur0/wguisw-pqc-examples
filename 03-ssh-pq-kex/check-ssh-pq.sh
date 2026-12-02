@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-TARGET="${1:-git@github.com}"
+TARGET="${1:-git@github.com}" # Domyślnie github.com, można podać inny host jako argument
 
 echo "Sprawdzanie wynegocjowanego KEX dla: ${TARGET}"
 echo "---------------------------------------------------------"

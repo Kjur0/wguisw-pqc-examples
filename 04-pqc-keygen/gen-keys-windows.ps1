@@ -1,6 +1,6 @@
 [CmdletBinding()]
 param(
-    [string]$OutDir = ".\keys"
+    [string]$OutDir = ".\keys" # Domyślnie katalog 'keys' w bieżącym katalogu, można podać inny katalog jako argument
 )
 
 New-Item -ItemType Directory -Path $OutDir -Force | Out-Null

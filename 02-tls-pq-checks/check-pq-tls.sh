@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-HOST="${1:-pq.cloudflareresearch.com}"
-PORT="${2:-443}"
+HOST="${1:-pq.cloudflareresearch.com}" # Domyślnie pq.cloudflareresearch.com, można podać inny host jako argument
+PORT="${2:-443}" # Domyślnie port 443, można podać inny port jako argument
 
 if ! command -v openssl >/dev/null 2>&1; then
   echo "Błąd: nie znaleziono 'openssl' w PATH." >&2

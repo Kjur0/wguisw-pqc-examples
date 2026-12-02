@@ -1,6 +1,6 @@
 [CmdletBinding()]
 param(
-    [string]$StorePath = "Cert:\LocalMachine\My"
+    [string]$StorePath = "Cert:\LocalMachine\My" # Domyślnie magazyn certyfikatów lokalnego komputera (My)
 )
 
 if (-not (Test-Path $StorePath)) {

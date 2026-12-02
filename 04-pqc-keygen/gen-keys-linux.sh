@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-OUT_DIR="./keys"
+OUT_DIR="${1:-./keys}" # Domyślnie katalog 'keys' w bieżącym katalogu, można podać inny katalog jako argument
 mkdir -p "$OUT_DIR"
 
 echo "Generowanie kluczy (OpenSSL $(openssl version | awk '{print $2}'))..."
